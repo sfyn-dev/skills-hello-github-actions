@@ -13,7 +13,7 @@ jobs:
       - name: Create txt
         run: echo "Hello, world!" > hello.txt
       - name: Upload hello.txt
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: hello-txt-file
           path: hello.txt
